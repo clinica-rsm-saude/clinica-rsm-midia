@@ -1,0 +1,9 @@
+{
+  "semana": "2026-11 semana01",
+  "itens": [
+    {"id": "reel01", "tipo": "REELS", "data": "2026-11-23T11:30:00-03:00", "midia": "https://raw.githubusercontent.com/clinica-rsm-saude/clinica-rsm-midia/main/2026-11/semana01/Reel01_Riso_Gastropediatria.mp4", "capa": "https://raw.githubusercontent.com/clinica-rsm-saude/clinica-rsm-midia/main/2026-11/semana01/Reel01_Riso_Gastropediatria_capa.jpg"},
+    {"id": "post1", "tipo": "IMAGE", "data": "2026-11-24T11:30:00-03:00", "midia": "https://raw.githubusercontent.com/clinica-rsm-saude/clinica-rsm-midia/main/2026-11/semana01/Semana01_Post1_Pediatria_Desidratacao.jpg"},
+    {"id": "post2", "tipo": "IMAGE", "data": "2026-11-26T11:30:00-03:00", "midia": "https://raw.githubusercontent.com/clinica-rsm-saude/clinica-rsm-midia/main/2026-11/semana01/Semana01_Post2_Gastro_Azia_Festas.jpg"},
+    {"id": "post3", "tipo": "IMAGE", "data": "2026-11-28T11:30:00-03:00", "midia": "https://raw.githubusercontent.com/clinica-rsm-saude/clinica-rsm-midia/main/2026-11/semana01/Semana01_Post3_Empresas_NR1_PGR2027.jpg"}
+  ]
+}
